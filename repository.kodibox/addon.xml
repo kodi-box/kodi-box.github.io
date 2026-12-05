@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="repository.kodibox"
+       name="Kodi-Box Repository"
+       version="1.0.0"
+       provider-name="kodi-box">
+    <extension point="xbmc.addon.repository" name="Kodi-Box Repository">
+        <dir>
+            <info compressed="false">https://kodi-box.github.io/zips/addons.xml</info>
+            <checksum>https://kodi-box.github.io/zips/addons.xml.md5</checksum>
+            <datadir zip="true">https://kodi-box.github.io/zips/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Official Kodi-Box Addon Repository</summary>
+        <description lang="en_GB">Install and automatically update Kodi-Box addons, including Fire TV Native Input &amp; QR Keyboard.</description>
+        <platform>all</platform>
+        <website>https://github.com/kodi-box</website>
+    </extension>
+</addon>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="repository.kodibox"
+       name="Kodi-Box Repository"
+       version="1.0.0"
+       provider-name="kodi-box">
+    <extension point="xbmc.addon.repository" name="Kodi-Box Repository">
+        <dir>
+            <info compressed="false">https://kodi-box.github.io/zips/addons.xml</info>
+            <checksum>https://kodi-box.github.io/zips/addons.xml.md5</checksum>
+            <datadir zip="true">https://kodi-box.github.io/zips/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Official Kodi-Box Addon Repository</summary>
+        <description lang="en_GB">Install and automatically update Kodi-Box addons, including Fire TV Native Input &amp; QR Keyboard.</description>
+        <platform>all</platform>
+        <website>https://github.com/kodi-box</website>
+    </extension>
+</addon>
+<addon id="service.firetv.input"
+       name="Fire TV Native Input &amp; QR Keyboard"
+       version="1.0.0"
+       provider-name="FireTV-Kodi">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.service" library="service.py" start="login"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Use Fire TV native keyboard, voice dictation, remote keys, and QR phone typing in Kodi</summary>
+        <description lang="en_GB">Automatically intercepts Kodi's virtual keyboard across all addons to launch Fire TV's native Android keyboard (with Alexa voice input, remote key support, and Fire TV mobile app integration) alongside a Fire TV-style QR code for instant phone typing and voice input.</description>
+        <platform>all</platform>
+        <license>MIT</license>
+    </extension>
+</addon>
+</addons>
